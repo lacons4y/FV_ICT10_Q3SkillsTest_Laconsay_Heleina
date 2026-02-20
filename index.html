@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Account Creation</title>
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+
+<body style="margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; font-family:'Segoe UI', sans-serif; background: linear-gradient(135deg, #dabfff, #7FDEFF); background-repeat:no-repeat; background-attachment:fixed;">
+
+<div style="max-width:500px; margin:auto; background:#ffffff; padding:45px; border-radius:24px; box-shadow:0 25px 55px rgba(44,42,74,0.25); border-top:8px solid #907AD6; text-align:center;">
+
+<h2 style="margin-bottom:35px; font-size:30px; font-weight:700; color:#2C2A4A;">Create an Account</h2>
+
+<input id="username" type="text" placeholder="Username" style="width:100%; padding:14px; margin-bottom:18px; border-radius:12px; border:2px solid #dabfff; font-size:16px; outline:none;">
+
+<input id="password" type="password" placeholder="Password" style="width:100%; padding:14px; margin-bottom:25px; border-radius:12px; border:2px solid #dabfff; font-size:16px;outline:none;">
+
+<button py-click="validate_account" style="width:100%; padding:15px; font-size:18px; border:none; border-radius:14px; background: linear-gradient(90deg, #907AD6, #4F518C, #2C2A4A); color:white; font-weight:600; cursor:pointer; box-shadow:0 8px 20px rgba(44,42,74,0.35);">Sign Up</button>
+
+<div id="result" style="margin-top:28px; padding:18px; border-radius:14px; background:#f4f3ff; font-size:16px; font-weight:600; color:#2C2A4A;"></div>
+
+</div>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
